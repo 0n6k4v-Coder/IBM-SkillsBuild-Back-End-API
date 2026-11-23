@@ -1,0 +1,9 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors and local tooling
+.vscode/
+.idea/
+*.swp
+*.swo
